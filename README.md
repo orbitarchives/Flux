@@ -8,6 +8,13 @@ Flux is a minimal, powerful USB flashing utility. Turn your Android device
 into a portable bootable USB creator with an intuitive interface and
 advanced controls. No root. Completely offline. Ad-free.
 
+## Screenshots
+
+<p align="center">
+  <img src="preview/flux-home.png" alt="FLUX home screen" width="320">
+  <img src="preview/flux-flashing.png" alt="FLUX flashing screen" width="320">
+</p>
+
 ## Features
 - Windows ISO → FAT32 format + file copy + install.wim split into spanned
   .swm parts over the 4 GiB FAT32 limit, signed UEFI bootloader kept,
